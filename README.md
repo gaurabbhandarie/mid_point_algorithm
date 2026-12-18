@@ -23,15 +23,8 @@ with an interactive Matplotlib animation.
 Clone the repository and open its directory:
 
 ``` bash
-git clone <YOUR-REPOSITORY-URL>
-cd <REPOSITORY-DIRECTORY>
-```
-
-Create and activate a virtual environment (Windows PowerShell):
-
-``` powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
+git clone https://github.com/gaurabbhandarie/mid_point_algorithm.git
+cd mid_point_algorithm
 ```
 
 Install dependencies:
@@ -43,7 +36,7 @@ python -m pip install -r requirements.txt
 ## Run
 
 ``` bash
-python midpoint_subdivision.py
+python mid_point_algorithm.py
 ```
 
 Enter the clipping-window and line coordinates in the terminal. Press
